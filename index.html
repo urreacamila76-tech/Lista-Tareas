@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tareas con procesos</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <main class="app-container">
+        <h1>LISTA DE TAREAS</h1>
+
+        <section class="tarea-container">
+        <div class="counters">
+            <p>Total: <span id="total">0</span></p>
+            <p>Completadas: <span id="completed">0</span></p>
+            <p>Pendientes: <span id="pending">0</span></p>
+        </div>
+
+        <div class="procesos-section">
+            <div class="procesos-bar">
+                <div id="procesos-fill"></div>
+            </div>
+            <p id="procesos-texto">0 % completado</p>
+        </div>
+
+        <form id="tarea-form">
+            <input
+            type="text"
+            id="tarea-input"
+            placeholder="Escribe una tarea: ..."
+            >
+
+            <button type ="submit">Agregar</button>
+        </form>
+
+        <p id="error-mensaje"></p>
+        <p id="vacio-mensaje">No hay tareas registradas</p>
+        <ul id="tarea-list"></ul>
+
+    </section>
+
+    </main>
+
+</body>
+</html>
