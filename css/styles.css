@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 30px 15px;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.tarea-container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.counters {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.procesos-section {
+    margin-bottom: 20px;
+}
+
+.procesos-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#procesos-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #36a269;
+    transition: width 0.3s;
+}
+
+#procesos-texto {
+    text-align: center;
+    margin-top: 10px;
+}
+
+#tarea-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+#tarea-input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#tarea-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#tarea-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+}
+
+.tarea-text {
+    overflow-wrap: anywhere;
+    flex: 1;
+}
+
+.tarea-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.complete-btn {
+    background-color: #36a269;
+}
+
+.delete-btn {
+    background-color: #d9534f;
+}
+
+.completed {
+    background-color: #d9f0df !important;
+}
+
+.completed .tarea-text {
+    text-decoration: line-through;
+    color: #777;
+}
+
+#error-mensaje {
+    color: red;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+#vacio-mensaje {
+    text-align: center;
+    color: #777;
+    margin-top: 20px;
+}
+
+#vacio-mensaje:empty {
+    display: none;
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .tarea-container {
+        padding: 15px;
+    }
+
+    .counters {
+        flex-direction: column;
+    }
+
+    #tarea-form {
+        flex-direction: column;
+    }
+
+    #tarea-form button {
+        width: 100%;
+    }
+
+    #tarea-list li {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .tarea-actions button {
+        flex: 1;
+    }
+}
